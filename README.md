@@ -34,13 +34,13 @@ This project demonstrates full AI pipeline development including model integrati
 ##  System Architecture
 
 Mobile App (Flutter)  
-⬇  
+
 REST API Request  
-⬇  
+
 FastAPI Backend  
-⬇  
+
 YOLO Model Inference  
-⬇  
+
 Detection Results Returned  
 
 ---
